@@ -1,0 +1,100 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+body{
+    background-color: #282c31 ;
+    color:whitesmoke;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+
+.WHITE{
+    background-color: white;
+    color: black;
+    font-size: 15px;
+    
+}
+.ORANGE{
+    background-color: #ff9b00;
+    color: white
+    font-size: 10px;
+
+}
+
+.RED{
+    background-color: #e53e44;
+    color: white;
+    font-size: 10px;
+
+    
+}
+
+.skyblue{
+    background-color: #07b8c7;
+    color: white;
+    font-size: 10px;
+    font-weight: 50%;
+    
+}
+    
+th{
+    align-items:center ;
+    border: transparent;
+    border-spacing: 5px;
+    padding: 10px;
+}
+
+th::first-line{
+    text-transform:uppercase ;
+
+
+}
+th::first-line{
+    font-size: 15px;
+    font-weight: bold;
+}
+
+    
+
+    
+td{
+    align-items:center ;
+    text-align: center;
+    border: 1px solid #7d8186;
+    border-spacing: 5px;
+    padding: 10px;
+    color:  whitesmoke;
+    
+}
+
+table{
+    align-items: center;
+    width: 50%;
+    font-size: large;
+    text-align: center;
+    padding: 20px;
+    border-collapse: collapse;
+}
+
+button{
+    background-color: #e53e44;
+    color: white;
+    border: 1px solid transparent;
+    border-radius: 15px;
+    padding: 2px;
+    width: 80px;
+    height: 25px
+}
+ 
+button:hover{
+    transform: scale(1.1);
+    transition: 0.9s;
+}
+
+    
+
+
